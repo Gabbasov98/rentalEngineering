@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/fancybox.css">
     <link rel="stylesheet" href="css/odometer-theme-default.css">
+    <link rel="stylesheet" href="css/nouislider.min.css">
     <link rel="stylesheet" href="css/style.min.css">
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <title>Главная</title>
@@ -85,20 +86,10 @@
                                             <img src="img/site.webp" alt="">
                                         </a>
                                         <div class="_mt24">
-                                            <div class="h4">
-                                                Сайт компании VECTOR
+                                            <div class="text16">
+                                                Компания Рентал Инжиниринг является официальным производителем грузопассажирских подъемников
+                                                VECTOR
                                             </div>
-                                        </div>
-                                        <div class="_mt12">
-                                            <div class="text18">
-                                                Грузопассажирские подъемники от производителя
-                                            </div>
-                                        </div>
-                                        <div class="_flex _mt16">
-                                            <a href="" class="arrow-link">
-                                                <span>Перейти</span>
-                                                <img src="img/arrow-right.svg" alt="">
-                                            </a>
                                         </div>
                                     </div>
                                 </div>
@@ -208,34 +199,6 @@
                             Аренда грузопассажирских подъемников
                         </h1>
                     </div>
-                    <div class="_mt20 _mt16-tablet">
-                        <div class="link-slider slider">
-                            <div class="swiper-container">
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <a href="" class="link-slider__item">
-                                            Грузопассажирские
-                                        </a>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <a href="" class="link-slider__item">
-                                            Фасадные
-                                        </a>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <a href="" class="link-slider__item">
-                                            Мачтовые
-                                        </a>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <a href="" class="link-slider__item">
-                                            Грузовые
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                     <div class="catalog-info__grid">
                         <div class="catalog-info__col">
                             <div class="text">
@@ -276,56 +239,78 @@
 
             <div class="catalog m-section m-section--small">
                 <div class="container">
-                    <div class="filter">
-                        <div class="filter-slider slider">
-                            <div class="swiper-container">
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <div class="filter__check">
+                    <div class="catalog-filter _flex">
+                        <div class="c-select" data-select>
+                            <!-- скрытое поле для отправки формы -->
+                            <input type="hidden" name="category" value="">
+
+                            <button type="button" class="c-select__trigger" aria-haspopup="listbox" aria-expanded="false">
+                                <span class="c-select__value">Выбрать категорию</span>
+                                <svg width="13" height="8" viewBox="0 0 13 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11.7303 0.53037L6.13027 6.13037L0.530273 0.530371" stroke-width="1.5" stroke="#36418F" />
+                                </svg>
+                            </button>
+
+                            <ul class="c-select__list" role="listbox" tabindex="-1">
+                                <li class="c-select__option" role="option" data-value="gruzopassazhirskie">
+                                    Аренда грузопассажирских подъемников
+                                </li>
+                                <li class="c-select__option" role="option" data-value="fasadnye">
+                                    Аренда фасадных подъемников
+                                </li>
+                                <li class="c-select__option" role="option" data-value="machtovye">
+                                    Аренда мачтового подъемника
+                                </li>
+                                <li class="c-select__option" role="option" data-value="gruzovye">
+                                    Аренда грузового подъемника
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="param-filter">
+                            <div class="param-filter__show">
+                                <img src="img/filter.svg" alt="">
+                                <span class="text14">
+                                    Фильтр по параметрам
+                                </span>
+                            </div>
+                            <div class="param-filter__hidden">
+                                <div class="param-filter__type">
+                                    <p class="rs__title">Тип</p>
+                                    <div class="param-filter__type-items">
+                                        <div class="m-check">
                                             <input type="checkbox">
                                             <label>
-                                                <span>Все</span>
+                                                <span class="text13">
+                                                    1 кабина
+                                                </span>
                                             </label>
                                         </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="filter__check">
+                                        <div class="m-check">
                                             <input type="checkbox">
                                             <label>
-                                                <span>до 1000 кг</span>
+                                                <span class="text13">
+                                                    2 кабины
+                                                </span>
                                             </label>
                                         </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="filter__check">
-                                            <input type="checkbox">
-                                            <label>
-                                                <span>до 2000 кг</span>
-                                            </label>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="filter__check">
-                                            <input type="checkbox">
-                                            <label>
-                                                <span>> 150 м</span>
-                                            </label>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="filter__check">
-                                            <input type="checkbox">
-                                            <label>
-                                                <span>200 > м</span>
-                                            </label>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <button class="filter__clear">
-                                            <span>Сбросить</span>
-                                        </button>
                                     </div>
                                 </div>
+                                <div class="param-filter__ranges">
+                                    <div class="rs" data-range-slider data-min="300" data-max="8000" data-start="1500" data-step="50" data-unit="кг" data-name="capacity">
+                                        <p class="rs__title">Грузоподъемность</p>
+                                    </div>
+
+                                    <div class="rs" data-range-slider data-min="36" data-max="54" data-start="45" data-unit="м/мин" data-name="speed">
+                                        <p class="rs__title">Скорость подъема</p>
+                                    </div>
+
+                                    <div class="rs" data-range-slider data-min="150" data-max="500" data-start="250" data-step="10" data-unit="м" data-name="height" data-min-label="от 150 м" data-max-label="до 500 м">
+                                        <p class="rs__title">Высота подъема</p>
+                                    </div>
+                                </div>
+                                <button class="param-filter__btn m-btn m-btn-blue-outline">
+                                    <span>Показать</span>
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -1166,6 +1151,97 @@
                 </div>
             </div>
 
+            <div class="faq m-section m-section--small">
+                <div class="container">
+                    <div class="faq__items">
+                        <div class="qa-card anim-newSing anim-newSing--transform">
+                            <div class="qa-card__show">
+                                <div class="qa-card__title h4">
+                                    Где используются грузопассажирские подъемники
+                                </div>
+                                <div class="qa-card__btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                        <rect y="10" width="22" height="2" fill="#222222" />
+                                        <rect class="_hide" x="10" width="2" height="22" fill="#222222" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="qa-card__hidden">
+                                <div class="text">
+                                    <p>
+                                        Стоит отметить, что все модели грузопассажирских подъемников VECTOR и платформ производства Scanclimber отличает современная электронная система торможения и контроля хода.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="qa-card anim-newSing anim-newSing--transform">
+                            <div class="qa-card__show">
+                                <div class="qa-card__title h4">
+                                    Когда необходимо выбрать высоту подъема
+                                </div>
+                                <div class="qa-card__btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                        <rect y="10" width="22" height="2" fill="#222222" />
+                                        <rect class="_hide" x="10" width="2" height="22" fill="#222222" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="qa-card__hidden">
+                                <div class="text">
+                                    <p>
+                                        Стоит отметить, что все модели грузопассажирских подъемников VECTOR и платформ производства Scanclimber отличает современная электронная система торможения и контроля хода.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="qa-card anim-newSing anim-newSing--transform">
+                            <div class="qa-card__show">
+                                <div class="qa-card__title h4">
+                                    Как осуществляется доставка на объект
+                                </div>
+                                <div class="qa-card__btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                        <rect y="10" width="22" height="2" fill="#222222" />
+                                        <rect class="_hide" x="10" width="2" height="22" fill="#222222" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="qa-card__hidden">
+                                <div class="text">
+                                    <p>
+                                        Стоит отметить, что все модели грузопассажирских подъемников VECTOR и платформ производства Scanclimber отличает современная электронная система торможения и контроля хода.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="qa-card anim-newSing anim-newSing--transform">
+                            <div class="qa-card__show">
+                                <div class="qa-card__title h4">
+                                    Что выгодно аренда или покупка подъемника
+                                </div>
+                                <div class="qa-card__btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                                        <rect y="10" width="22" height="2" fill="#222222" />
+                                        <rect class="_hide" x="10" width="2" height="22" fill="#222222" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="qa-card__hidden">
+                                <div class="text">
+                                    <p>
+                                        Стоит отметить, что все модели грузопассажирских подъемников VECTOR и платформ производства Scanclimber отличает современная электронная система торможения и контроля хода.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
             <div class="main-info m-section m-section--small _last">
                 <div class="container">
                     <div class="main-info__inner">
@@ -1513,6 +1589,7 @@
     <script src="js/swiper-bundle.min.js"></script>
     <script src="js/fancybox.umd.js"></script>
     <script src="js/odometer.js"></script>
+    <script src="js/nouislider.min.js"></script>
     <script src="js/main.min.js"></script>
 
 </body>

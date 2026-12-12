@@ -1,0 +1,163 @@
+.catalog-filter{
+  gap: 1.25em;
+  .c-select{
+    min-width: 18.75em;
+  }
+}
+
+.param-filter{
+  position: relative;
+  min-width: 15em;
+  &__show{
+    img{
+      width: 1.25em;
+    }
+  }
+  &__hidden{
+    overflow: hidden;
+    padding: 1em;
+    max-height: unset;
+  }
+  &__ranges{
+    @include grid100gap(1.25em);
+  }
+  &__btn{
+    width: 100%;
+    margin-top: 1.375em;
+    height: 2.5em;
+    span{
+      font-size: 1em;
+    }
+  }
+  &__type{
+    margin-bottom: 1em;
+    .rs__title{
+      margin: 0;
+    }
+    &-items{
+      margin-top: .5em;
+      display: flex;
+      gap: 1.44em;
+      align-items: center;
+      .m-check label{
+        color: #666;
+      }
+    }
+  }
+  &._open{
+    .param-filter__hidden{
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+}
+
+:root {
+  --rs-accent: #3b4a9e;   /* ползунок, заголовок */
+  --rs-track: #e3e5ec;    /* линия */
+  --rs-tooltip: #8a8c94;  /* значение над ползунком */
+  --rs-label: #1d1d1f;    /* мин / макс */
+}
+
+.rs__title {
+  margin: 0 0 1.5em;
+  font-size: .875em;
+  color: $primary;
+}
+
+.rs__labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: .75em;
+  font-size: .875em;
+  font-weight: 500;
+  font-family: $font2;
+}
+
+/* ===== Переопределение стилей noUiSlider ===== */
+.rs .noUi-target {
+  height: .25em;
+  background: #D2DCE8;
+  border: none;
+  border-radius: .625em;
+  box-shadow: none;
+}
+
+.rs .noUi-connect { background: $primary; }
+
+.rs .noUi-handle {
+  width: 2.25em;
+  height: .875em;
+  top: -.3125em;
+  right: -1.125em;               /* половина ширины */
+  background: var(--rs-accent);
+  border: none;
+  border-radius: 6.25em;
+  box-shadow: none;
+  cursor: grab;
+}
+.rs .noUi-handle:active { cursor: grabbing; }
+.rs .noUi-handle::before,
+.rs .noUi-handle::after { display: none; }   /* убираем полоски */
+
+.rs .noUi-handle:focus-visible {
+  outline: 2px solid $primary;
+  outline-offset: 3px;
+}
+
+.rs .noUi-tooltip {
+  bottom: 100%;
+  padding: 0;
+  background: none;
+  border: none;
+  font-size: .8125em;
+  line-height: 120%;
+  color: #666;
+  white-space: nowrap;
+}
+
+
+@media screen and (max-width: 992px){
+  .catalog-filter{
+    .param-filter,
+    .c-select{
+      min-width: unset;
+      width: calc(50% - .625em);
+    }
+  }
+
+  .param-filter{
+    &__show{
+      justify-content: unset;
+    }
+  }
+}
+
+@media screen and (max-width: 576px){
+  .catalog-filter{
+    gap: .75em;
+    .param-filter{
+      width: 3em;
+    }
+    .c-select{
+      flex-grow: 1;
+      width: unset;
+    }
+  }
+
+  .param-filter{
+    &__show{
+      padding: 0;
+      justify-content: center;
+      span{
+        display: none;
+      }
+    }
+    &__hidden{
+      left: unset;
+      right: 0;
+      width: 22.5em;
+    }
+  }
+}
