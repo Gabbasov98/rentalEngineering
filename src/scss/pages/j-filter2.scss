@@ -61,7 +61,7 @@
 }
 
 .rs__title {
-  margin: 0 0 1.5em;
+  margin: 0 0 1.75em;
   font-size: .875em;
   color: $primary;
 }
@@ -82,6 +82,7 @@
   border: none;
   border-radius: .625em;
   box-shadow: none;
+  padding: 0 1.125em;
 }
 
 .rs .noUi-connect { background: $primary; }
@@ -115,6 +116,8 @@
   line-height: 120%;
   color: #666;
   white-space: nowrap;
+  left: var(--tip-left, 50%);
+  transform: translateX(var(--tip-shift, -50%));
 }
 
 
