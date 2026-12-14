@@ -41,11 +41,11 @@
     margin-top: auto;
     padding-top: .875em;
     display: grid;
-    grid-template-columns: auto 14.375em;
-    justify-content: space-between;
+    grid-template-columns: calc(100% - 14.375em) 14.375em;
   }
   &__img{
     @include imgCover(55%);
+    width: 100%;
   }
   &__info{
     position: relative;
