@@ -18,7 +18,8 @@
     @include grid100gap(.5em);
   }
   &__desc{
-    margin-top: .9em;
+    margin-top: 1em;
+    max-width: 56em;
   }
   &__grid{
     margin-top: 2.75em;
