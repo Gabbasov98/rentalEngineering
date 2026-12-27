@@ -125,6 +125,7 @@
     display: flex;
     align-items: center;
     gap: var(--cl-gap);
+    display: none;
     &__items {
       gap: var(--cl-gap);
       width: max-content;
