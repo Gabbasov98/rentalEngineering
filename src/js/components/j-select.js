@@ -82,6 +82,6 @@ function initSelect(root) {
 }
 
 // Пример: слушаем выбор
-document.querySelector('[data-select]').addEventListener('change', e => {
-    console.log('Выбрано:', e.detail);
-});
+// document.querySelector('[data-select]').addEventListener('change', e => {
+//     console.log('Выбрано:', e.detail);
+// });
